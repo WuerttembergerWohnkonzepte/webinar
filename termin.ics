@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Turbo Flippers//Turbo Inner Circle Online//DE
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:webinar-erste-immobilie-20270127@turbo.flippers
+DTSTAMP:20261222T090000Z
+DTSTART:20270127T180000Z
+DTEND:20270127T193000Z
+SUMMARY:Live-Webinar: Deine erste Immobilie 2027
+DESCRIPTION:Live-Webinar mit Doro und Marco von Turbo Flippers. Deinen pe
+ rsönlichen Zugangslink bekommst du frühestens sieben Tage vorher per E
+ -Mail.
+LOCATION:Online
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Dein Webinar startet um 19 Uhr
+END:VALARM
+END:VEVENT
+END:VCALENDAR
